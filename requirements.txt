@@ -1,0 +1,6 @@
+# requirements.txt — all project dependencies
+# GitHub Actions installs these automatically via pip
+
+pytest==8.3.5
+flake8==7.1.1
+pytest-cov==6.0.0   # optional: shows which lines are tested
